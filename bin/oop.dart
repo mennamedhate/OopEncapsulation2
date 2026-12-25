@@ -53,4 +53,7 @@ manager.display_role();
 Developer developer=Developer("Menna",155 ,180000 , "java");
 developer.display_info();
 developer.display_role();
+ Developer developer2=Developer("Mohamed",150 ,150000 , "C++");
+ developer2.display_info();
+ developer2.display_role();
 }
